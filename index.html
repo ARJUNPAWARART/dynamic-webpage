@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic Webpage</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 50px;
+        }
+        #content {
+            font-size: 20px;
+            margin: 20px;
+            color: #333;
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Dynamic Content Example</h1>
+    <div id="content">Click the button to change this text.</div>
+    <button onclick="changeContent()">Click Me</button>
+
+    <script>
+        function changeContent() {
+            const contentDiv = document.getElementById("content");
+
+            // Array of messages
+            const messages = [
+                "Hello! You clicked the button 🎉",
+                "Content updated dynamically!",
+                "JavaScript DOM manipulation in action!",
+                "Keep clicking to see more changes 😄"
+            ];
+
+            // Pick random message
+            const randomIndex = Math.floor(Math.random() * messages.length);
+
+            // Update content
+            contentDiv.textContent = messages[randomIndex];
+        }
+    </script>
+
+</body>
+</html>
